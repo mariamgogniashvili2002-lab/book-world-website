@@ -1,0 +1,232 @@
+body {
+  font-family: "Lato", sans-serif;
+  background: linear-gradient(to bottom, #020b17, #081a2f, #020b17);
+  color: white;
+  min-height: 100vh;
+}
+
+.header {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 20px 60px;
+  z-index: 100;
+  background: linear-gradient(to bottom, rgba(2, 11, 23, 0.95), transparent);
+  backdrop-filter: blur(4px);
+}
+
+.logo {
+  font-family: "Playfair Display", serif;
+  font-size: 20px;
+  color: #d4af37;
+  letter-spacing: 1px;
+}
+
+.header nav a {
+  margin-left: 30px;
+  color: #c9a95a;
+  text-decoration: none;
+  font-size: 15px;
+  letter-spacing: 1px;
+  transition: 0.3s;
+}
+
+.header nav a:hover {
+  color: white;
+  text-shadow: 0 0 12px gold;
+}
+
+.about-hero {
+  min-height: 100vh;
+  display: flex;
+  align-items: center;
+  padding: 140px 100px 80px;
+  position: relative;
+  background:
+    linear-gradient(rgba(2, 11, 23, 0.8), rgba(2, 11, 23, 0.5)),
+    url("./images/images-about/book.png") no-repeat center/cover;
+}
+
+.about-hero::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background: radial-gradient(
+    ellipse at 20% 50%,
+    rgba(212, 175, 55, 0.06) 0%,
+    transparent 60%
+  );
+  pointer-events: none;
+}
+
+.about-text {
+  max-width: 800px;
+  margin: 0 auto;
+  padding: 40px;
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(212, 175, 55, 0.2);
+  border-radius: 16px;
+  backdrop-filter: blur(6px);
+}
+
+.about-text .section-label {
+  font-family: "Playfair Display", serif;
+  font-size: 13px;
+  letter-spacing: 4px;
+  text-transform: uppercase;
+  color: #d4af37;
+  margin-bottom: 28px;
+  display: block;
+}
+
+.about-text h3 {
+  font-family: "Playfair Display", serif;
+  font-size: 42px;
+  font-weight: 900;
+  color: #d4af37;
+  margin-bottom: 36px;
+  line-height: 1.2;
+  text-shadow: 0 0 20px rgba(212, 175, 55, 0.4);
+  align-items: center;
+}
+
+.about-text p {
+  font-size: 16px;
+  line-height: 1.9;
+  color: rgba(255, 255, 255, 0.82);
+  margin-bottom: 18px;
+  font-weight: 300;
+  text-align: center;
+}
+.about-text p::after {
+  content: "";
+  display: block;
+  width: 40px;
+  height: 1px;
+  background: rgba(212, 175, 55, 0.3);
+  margin-top: 10px;
+}
+.section-title {
+  font-size: 32px;
+  text-transform: uppercase;
+  color: #d4af37;
+}
+.writers {
+  padding: 80px 60px 100px;
+  position: relative;
+  margin-top: 60px;
+}
+
+.writers::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 60px;
+  right: 60px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #d4af37, transparent);
+}
+
+.writers .section-title {
+  font-family: "Playfair Display", serif;
+  font-size: 32px;
+  letter-spacing: 5px;
+  text-transform: uppercase;
+  color: #d4af37;
+  text-align: center;
+  margin-bottom: 60px;
+}
+
+/* cards grid */
+.writers-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 28px;
+  max-width: 1100px;
+  margin: 0 auto;
+}
+
+.card {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid rgba(201, 169, 90, 0.25);
+  border-radius: 16px;
+  overflow: hidden;
+  transition:
+    transform 0.35s ease,
+    box-shadow 0.35s ease,
+    border-color 0.35s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.card:hover {
+  transform: translateY(-8px);
+  border-color: #d4af37;
+  box-shadow:
+    0 20px 40px rgba(0, 0, 0, 0.5),
+    0 0 20px rgba(212, 175, 55, 0.12);
+}
+section-title {
+  text-shadow: 0 0 10px rgba(212, 175, 55, 0.3);
+}
+.card img {
+  width: 110%;
+  height: 280px;
+  object-fit: cover;
+  object-position: top;
+  display: block;
+  filter: grayscale(20%);
+  transition: filter 0.35s ease;
+  opacity: 0.9;
+}
+
+.card:hover img {
+  filter: grayscale(0%);
+  opacity: 1;
+}
+
+.card-body {
+  padding: 20px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  gap: 8px;
+}
+
+.card-body .writer-name {
+  font-family: "Playfair Display", serif;
+  font-size: 15px;
+  color: #d4af37;
+  font-weight: 700;
+}
+
+.card-body p {
+  font-size: 13px;
+  line-height: 1.7;
+  color: rgba(255, 255, 255, 0.72);
+  font-weight: 300;
+}
+
+.quote {
+  text-align: center;
+  padding: 70px 60px;
+  font-family: "Playfair Display", serif;
+  font-style: italic;
+  font-size: 22px;
+  color: #d6c28a;
+  position: relative;
+  letter-spacing: 0.5px;
+}
+
+.quote::before {
+  content: "";
+  position: absolute;
+  top: 0;
+  left: 60px;
+  right: 60px;
+  height: 1px;
+  background: linear-gradient(to right, transparent, #d4af37, transparent);
+}
